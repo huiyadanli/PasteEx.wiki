@@ -81,13 +81,13 @@ cpp=^#include.*
 
 ### 自定义文件名生成语法
 
-注意自定义文件名中不能含有非法字符 ` \ / : * ? " < > | `
+注意自定义文件名中不能含有非法字符 ` \ / : * ? " < > | `。
 
-使用的 C# DateTime 的日期格式化语法，请使用 `$` 包裹需要格式化的字符串。
+使用 C# DateTime 的日期格式化语法，请使用 `$` 包裹需要格式化的字符串。
 
 比如：`Clip_$yyyyMMdd_HHmmss$`
 
-语法参见官方文档：
+日期格式化语法参见官方文档：
 
 [标准日期和时间格式字符串](https://docs.microsoft.com/dotnet/standard/base-types/standard-date-and-time-format-strings)
 
