@@ -15,4 +15,4 @@
 * [TODO](https://github.com/huiyadanli/PasteEx/wiki#todo)
 * [How to translate](https://github.com/huiyadanli/PasteEx/wiki#how-to-translate)
 
-### [License](https://github.com/huiyadanli/PasteEx/wiki#license)
+### [版权许可](https://github.com/huiyadanli/PasteEx/wiki#%E7%89%88%E6%9D%83%E8%AE%B8%E5%8F%AF)
