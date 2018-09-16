@@ -114,5 +114,12 @@ VS 2017 and .Net 4.5 or newer required.
 
 Reference: [C# i18n](https://github.com/Luke31/i18n-cs/wiki/C-Sharp)
 
-## License
-GPLv3
+## 版权许可
+
+PasteEx 使用 [GPLv3](http://www.gnu.org/licenses/quick-guide-gplv3.html) 协议进行发布。
+
+部分代码参考自 [PasteIntoFiles](https://github.com/EslaMx7/PasteIntoFiles)。
+
+用户配置存储，直接使用了 [PortableSettingsProvider](https://github.com/crdx/PortableSettingsProvider) (MIT)。
+
+图标使用了 interaction-Assets-icons 图标组 (Creative Commons Attribution-Share Alike 3.0 Unported License)。
