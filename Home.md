@@ -22,7 +22,13 @@
 纯绿色便携软件，只要在设置页面移除右键菜单，然后删除软件所在文件夹即可。
 
 ## 高级用法
+
 ### 命令行
+
+用户可以使用命令行来调用 PasteEx 的部分功能。
+
+配置右键菜单：
+
 ```
 PasteEx [/reg {/shift /fast}] [/unreg {/fast}]
 
@@ -43,6 +49,8 @@ PasteEx /reg /shift /fast
 PasteEx /unreg
 移除右键菜单
 ```
+
+粘贴为文件：
 
 ```
 PasteEx [/q] location [filename]
