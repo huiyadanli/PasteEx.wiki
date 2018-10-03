@@ -95,7 +95,28 @@ cpp=^#include.*
 
 比如：`Clip_$yyyyMMdd_HHmmss$`
 
-日期格式化语法参见官方文档：
+日期格式化语法：
+
+| 符号 | 说明 |
+| ------ | ------ |
+| yyyy | 年 (四位数) |
+| yy | 年 (两位数) |
+| MM | 月份 (01-12) |
+| M | 月份 (1-12) |
+| dddd | 星期几 |
+| ddd | 周几 |
+| dd | 日期 (01-31) |
+| d | 日期 (1-31) |
+| HH | 时 (00-23) |
+| H | 时 (0-23) |
+| hh | 时 (01-12) |
+| h | 时 (1-12) |
+| mm | 分 (00-59) |
+| m | 分 (0-59) |
+| ss | 秒 (00-59) |
+| s | 秒 (0-59) |
+
+更多语法及详情参见官方文档：
 
 [标准日期和时间格式字符串](https://docs.microsoft.com/dotnet/standard/base-types/standard-date-and-time-format-strings)
 
