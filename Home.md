@@ -9,9 +9,8 @@
 
 ![Screenshot](https://raw.githubusercontent.com/huiyadanli/PasteEx/master/Screenshot/Screenshot.png)
 ### 环境
-可以在 Windows 7 及更新版本的 Windows 上运行。
-
-需要 [.NET Framework 4.5](https://www.microsoft.com/zh-cn/download/details.aspx?id=30653) 环境的支持。
+* Windows 7 或更高版本。
+* [.NET Framework 4.5](https://www.microsoft.com/zh-cn/download/details.aspx?id=30653) 或更高版本。
 
 ### 运行
 先把本程序置于一个空文件夹内（运行过程中会在当前目录下释放配置文件）。
