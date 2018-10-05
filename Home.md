@@ -125,7 +125,11 @@ cpp=^#include.*
 
 ### 监听模式
 
+![开启监听模式](https://raw.githubusercontent.com/huiyadanli/PasteEx/master/Screenshot/Screenshot_m1.png)
+
 点击设置图标，在下拉菜单中选择监听模式，开启监听模式。PasteEx 将常驻在右下角托盘图标中。
+
+![监听模式启动](https://raw.githubusercontent.com/huiyadanli/PasteEx/master/Screenshot/Screenshot_m2.png)
 
 此时可以使用的功能如下：
 
