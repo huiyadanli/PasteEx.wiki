@@ -123,6 +123,11 @@ cpp=^#include.*
 
 [自定义日期和时间格式字符串](https://docs.microsoft.com/dotnet/standard/base-types/custom-date-and-time-format-strings)
 
+### 快速模式
+在设置页面添加 “快速粘贴为文件” 右键菜单，使用后不显示主界面，直接粘贴为文件。
+
+使用分析出的首位扩展名进行粘贴。
+
 ### 监听模式
 
 ![开启监听模式](https://raw.githubusercontent.com/huiyadanli/PasteEx/master/Screenshot/Screenshot_m1.png)
