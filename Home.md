@@ -22,6 +22,19 @@
 ### 卸载
 纯绿色便携软件，只要在设置页面移除右键菜单，然后删除软件所在文件夹即可。
 
+如果你删除了 PasteEx ，却忘记移除右键菜单，或者不能正常移除右键菜单相关功能项，可以使用下面的方法。
+
+把下列文本保存为 `.bat` 扩展名的文件，并右键以管理员权限运行即可。
+```
+@echo off
+REG DELETE "HKEY_LOCAL_MACHINE\SOFTWARE\Classes\Directory\Background\shell\PasteEx" /F
+REG DELETE "HKEY_LOCAL_MACHINE\SOFTWARE\Classes\Directory\shell\PasteEx" /F
+REG DELETE "HKEY_LOCAL_MACHINE\SOFTWARE\Classes\Directory\Background\shell\PasteExFast" /F
+REG DELETE "HKEY_LOCAL_MACHINE\SOFTWARE\Classes\Directory\shell\PasteExFast" /F
+echo 清理完毕
+pause
+```
+
 ## 高级用法
 
 ### 命令行
@@ -134,7 +147,7 @@ cpp=^#include.*
 
 点击设置图标，在下拉菜单中选择监听模式，开启监听模式。PasteEx 将常驻在右下角托盘图标中。
 
-如果你想要在打开 PasteEx 时直接开启监听模式，可以在设置页面勾选 "默认开启监听模式" 。
+如果你想要在双击打开 PasteEx 的时候直接开启监听模式，可以在设置页面勾选 "默认开启监听模式" 。
 
 ![监听模式启动](https://raw.githubusercontent.com/huiyadanli/PasteEx/master/Screenshot/Screenshot_m2.png)
 
