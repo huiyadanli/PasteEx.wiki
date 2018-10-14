@@ -24,7 +24,7 @@
 
 如果你删除了 PasteEx ，却忘记移除右键菜单，或者不能正常移除右键菜单相关功能项，可以使用下面的方法。
 
-把下列文本保存为 `.bat` 扩展名的文件，并右键以管理员权限运行即可。
+复制下列文本并保存为 `.bat` 扩展名的文件，然后右键以管理员权限运行即可。
 ```
 @echo off
 REG DELETE "HKEY_LOCAL_MACHINE\SOFTWARE\Classes\Directory\Background\shell\PasteEx" /F
