@@ -84,7 +84,7 @@ PasteEx /q "c:\" test.png
 ```
 cs=^using .*;$
 java=^package.*;$
-html=(? i)&lt;!DOCTYPE html
+html=(?i)&lt;!DOCTYPE html
 cpp=^#include.*
 ```
 
