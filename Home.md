@@ -147,7 +147,7 @@ cpp=^#include.*
 
 点击设置图标，在下拉菜单中选择监听模式，开启监听模式。PasteEx 将常驻在右下角托盘图标中。
 
-如果你想要在双击打开 PasteEx 的时候直接开启监听模式，可以在设置页面勾选 "默认开启监听模式" 。
+如果你想要在双击打开 PasteEx 的时候直接开启监听模式，可以在设置页面勾选 "默认开启监听模式"。
 
 ![监听模式启动](https://raw.githubusercontent.com/huiyadanli/PasteEx/master/Screenshot/Screenshot_m2.png)
 
