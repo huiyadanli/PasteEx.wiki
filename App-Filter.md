@@ -1,6 +1,6 @@
 ## 应用过滤
 
-图1
+![应用过滤设置](https://raw.githubusercontent.com/huiyadanli/PasteEx/master/Screenshot/Screenshot_s1.png)
 
 监听模式下，可以设置针对复制来源的过滤。对 "排除" 的应用放入剪切板的数据不做处理，或者仅对来自 "包括" 的应用剪切板数据做处理。
 
@@ -16,11 +16,11 @@
 
 但是有些复制来源完全不能知道到底是所属于哪个进程，比如系统自带的 PrtSc 键截图、 QQ 截图等，截图后会把图片塞入剪切板。
 
-图2
+![打开 Debug 窗口](https://raw.githubusercontent.com/huiyadanli/PasteEx/master/Screenshot/Screenshot_m3.png)
 
 此时就要用到 Debug 窗口，右键 PasteEx 的托盘图标 -> 高级 -> 打开 Debug 窗口，一个控制台窗口就打开了。
 
-图3
+![Debug 窗口](https://raw.githubusercontent.com/huiyadanli/PasteEx/master/Screenshot/Screenshot_c1.png)
 
 按下 PrtSc 键可以看到 Clipboard Owner (剪切板所有者，也就是复制来源) 是 Idle ，直接在设置中排除 Idle 就能过滤所有来自 Idle 的剪切板消息了。也就是说，设置排除后，监听模式不会去自动处理来自 PrtSc 键截图放入剪切板的图片。
 
