@@ -17,3 +17,4 @@
 * [How to translate](https://github.com/huiyadanli/PasteEx/wiki#how-to-translate)
 
 ### [版权许可](https://github.com/huiyadanli/PasteEx/wiki#%E7%89%88%E6%9D%83%E8%AE%B8%E5%8F%AF)
+### [隐私政策](https://github.com/huiyadanli/PasteEx/wiki#%E9%9A%90%E7%A7%81%E6%94%BF%E7%AD%96)
