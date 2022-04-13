@@ -192,3 +192,7 @@ PasteEx 使用 [GPLv3](http://www.gnu.org/licenses/quick-guide-gplv3.html) 协�
 用户配置存储，直接使用了 [PortableSettingsProvider](https://github.com/crdx/PortableSettingsProvider) (MIT)。
 
 软件图标使用了 interaction-Assets-icons 图标组 (Creative Commons Attribution-Share Alike 3.0 Unported License)。
+
+## 隐私政策
+
+PasteEx 仅会在启动时对用户以匿名的方式进行计数。不会收集任何软件配置、错误日志等信息。
